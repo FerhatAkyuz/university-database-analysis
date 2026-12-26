@@ -1,0 +1,61 @@
+bolum,sira,ogrenci_no,ad_soyad,gano
+Bilgisayar Mühendisliği,1,202001094,Ebru Yıldız,4.0
+Bilgisayar Mühendisliği,2,202001013,Ceren Bozkurt,3.95
+Bilgisayar Mühendisliği,3,202001100,Onur Uçar,3.91
+Elektrik-Elektronik Mühendisliği,1,202002061,Murat Karakaya,3.91
+Elektrik-Elektronik Mühendisliği,2,202002020,Melis Uysal,3.71
+Elektrik-Elektronik Mühendisliği,3,202002076,Melis Polat,3.63
+Endüstri Mühendisliği,1,202005058,Esra Şahin,3.96
+Endüstri Mühendisliği,2,202005002,Ali Erdem,3.86
+Endüstri Mühendisliği,3,202005043,Cem Bulut,3.73
+Fizik,1,202007050,Nehir Ünal,3.5
+Fizik,2,202007041,Özge Kılıç,3.13
+Fizik,3,202007028,Kaan Erdoğan,3.08
+Kimya,1,202008050,Gamze Kocabaş,3.88
+Kimya,2,202008017,Enes Turan,3.41
+Kimya,3,202008055,Selim Arslan,3.36
+Makine Mühendisliği,1,202003078,Ali Kara,3.96
+Makine Mühendisliği,2,202003001,Ece Keskin,3.86
+Makine Mühendisliği,3,202003102,Kemal Ekinci,3.85
+Matematik,1,202006035,Volkan Bayram,3.75
+Matematik,2,202006022,Hilal Avcı,3.67
+Matematik,3,202006070,Esra Çelik,3.36
+Matematik Öğretmenliği,1,202016050,Pınar Yılmaz,4.0
+Matematik Öğretmenliği,2,202016020,Esra Duman,3.85
+Matematik Öğretmenliği,3,202016018,Ali Yıldırım,3.73
+Mimarlık,1,202019072,Mehmet Keskin,4.0
+Mimarlık,2,202019026,Melis Öztürk,3.91
+Mimarlık,3,202019001,Tolga Çelik,3.89
+Moleküler Biyoloji ve Genetik,1,202009034,Ali Sezer,3.98
+Moleküler Biyoloji ve Genetik,2,202009032,Batuhan Duman,3.83
+Moleküler Biyoloji ve Genetik,3,202009036,Ece Kaplan,3.33
+Psikoloji,1,202010023,Elif Coşkun,3.99
+Psikoloji,2,202010063,Nur Özkan,3.95
+Psikoloji,3,202010050,Özge Demir,3.79
+Rehberlik ve Psikolojik Danışmanlık,1,202018050,Defne Sezer,3.78
+Rehberlik ve Psikolojik Danışmanlık,2,202018031,Yusuf Aksoy,3.73
+Rehberlik ve Psikolojik Danışmanlık,3,202018068,Rabia Özer,3.56
+Siyaset Bilimi ve Kamu Yönetimi,1,202015035,Şeyma Bozkurt,3.96
+Siyaset Bilimi ve Kamu Yönetimi,2,202015013,Merve Avcı,3.86
+Siyaset Bilimi ve Kamu Yönetimi,3,202015053,Hande Özdemir,3.82
+Tarih,1,202011047,Tuna Türk,3.94
+Tarih,2,202011021,Ebru Akbulut,3.73
+Tarih,3,202011023,Arda Akbulut,3.66
+Uluslararası İlişkiler,1,202014041,Ayşe Gök,4.0
+Uluslararası İlişkiler,2,202014056,Cansu Arslan,3.79
+Uluslararası İlişkiler,3,202014005,Defne Özer,3.57
+İktisat,1,202012031,Ilgın Ateş,3.94
+İktisat,2,202012093,Sena Bayram,3.92
+İktisat,3,202012023,Dilara Kaya,3.88
+İngilizce Öğretmenliği,1,202017052,Deniz Altun,3.92
+İngilizce Öğretmenliği,2,202017041,Yağmur Akbulut,3.9
+İngilizce Öğretmenliği,3,202017053,Uğur Çelik,3.9
+İnşaat Mühendisliği,1,202004017,Gizem Toprak,3.94
+İnşaat Mühendisliği,2,202004007,Tuğba Doğan,3.79
+İnşaat Mühendisliği,3,202004033,Zeynep Kurt,3.61
+İç Mimarlık,1,202020048,Cansu Şimşek,3.76
+İç Mimarlık,2,202020031,Barış Demir,3.71
+İç Mimarlık,3,202020016,Batuhan Tekin,3.5
+İşletme,1,202013064,Ahmet Tunç,3.94
+İşletme,2,202013092,Mehmet Eren,3.88
+İşletme,3,202013008,Eren Tunç,3.81
