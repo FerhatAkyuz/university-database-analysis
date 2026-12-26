@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+# Veritabanı 'python -m unidb build' ile üretilir (~38 MB); simülasyonun gizli parametreleri de oradan çıkar
+data/*.db
+data/*.db-journal
+data/hidden_*.csv
